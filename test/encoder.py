@@ -1,4 +1,4 @@
-from cocotb.triggers import RisingEdge, FallingEdge, ClockCycles
+from microcotb.triggers import RisingEdge, FallingEdge, ClockCycles
 import random
 class Encoder():
 
